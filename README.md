@@ -21,6 +21,4 @@ Estudiante de **Tecnología en Análisis y Desarrollo de Software (ADSO)** en el
 
 #### 📫 Contacto y Redes
 - **LinkedIn:** [Pablo Quiroga](https://www.linkedin.com/in/pablo-quiroga-987b3b2b7)
-pablo-quiroga-987b3b2b7
-)
 - **Correo:** pabloquiroga0987@gmail.com
